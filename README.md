@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Abhinay 👋
 
-<!--
-**Abhinay-Tiwari01/Abhinay-Tiwari01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Java Backend Developer (Fresher)  
+🚀 Passionate about building scalable APIs using Spring Boot  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+- Java
+- Spring Boot
+- REST APIs
+- MySQL
+- JPA / Hibernate
+- HTML, CSS, JavaScript
+- Git & GitHub
+- Postman
+
+---
+
+## 🔥 Projects
+
+### 🔹 CRM Dashboard (Spring Boot + Thymeleaf)
+- Login authentication system
+- Manage Customers & Suppliers
+- Dashboard with sidebar UI
+
+### 🔹 MVC CRUD Application
+- Full CRUD operations
+- Login system implementation
+- Backend using Java
+
+### 🔹 Recipe Finder (React)
+- Search recipes using API
+- Popup UI with blur background
+
+---
+
+## 📈 Currently Learning
+- Advanced Spring Boot
+- REST API best practices
+
+---
+
+## 📫 Contact Me
+📧 tabhinay3@gmail.com
