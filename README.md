@@ -11,7 +11,7 @@
 - Java
 - Spring Boot
 - REST APIs
-- MySQL
+- MySQL / MS SQL
 - JPA / Hibernate
 - HTML, CSS, JavaScript
 - Git & GitHub
@@ -34,6 +34,10 @@
 ### 🔹 Recipe Finder (React)
 - Search recipes using API
 - Popup UI with blur background
+
+### 🔹Psm-Latest-exes-portal
+- help to download latest exes
+- upload in Dropbox download here
 
 ---
 
