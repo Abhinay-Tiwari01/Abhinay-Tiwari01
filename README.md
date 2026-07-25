@@ -13,24 +13,22 @@
 ---
 
 <div align="center">
+  <table>
+    <tr>
+      <td align="center" width="180">
+        <img src="https://avatars.githubusercontent.com/u/193894357?v=4" width="160" height="160" style="border-radius:50%; border:5px solid #2563eb; box-shadow:0 0 28px rgba(37,99,235,0.75);" />
+      </td>
+      <td align="left">
 
-<table>
-<tr>
-<td align="center" width="170">
-<img src="ATTACHMENT_IMAGE_URL" width="150" style="border-radius:50%; border:5px solid #2563eb; box-shadow:0 0 25px rgba(37,99,235,0.65);" />
-</td>
-<td align="left">
+### Hi, I'm Abhinay Tiwari
 
-## Hi, I'm Abhinay Tiwari
+Backend Java Developer focused on **Spring Boot**, **REST APIs**, **security**, and **full-stack development**.
 
-Backend Java Developer focused on **Spring Boot**, **REST APIs**, **database-driven applications**, and **security**.
+I build practical software with clean architecture, strong validation, and polished user experiences.
 
-I build practical software with clean architecture, strong validation, and a strong focus on real-world maintainability.
-
-</td>
-</tr>
-</table>
-
+      </td>
+    </tr>
+  </table>
 </div>
 
 ---
@@ -40,41 +38,48 @@ I build practical software with clean architecture, strong validation, and a str
 - Backend developer with strong experience in **Java** and **Spring Boot**.
 - Skilled in **REST API design**, **OAuth2/security**, **JPA/Hibernate**, and **transaction management**.
 - Comfortable building and integrating frontend layers using **HTML5, CSS, JavaScript, and React**.
-- Interested in **clean code**, **refactoring**, **validation**, and **project architecture**.
-- Focused on shipping useful applications with a polished user experience.
+- Interested in **clean code**, **refactoring**, **validation**, and **application architecture**.
+- Focused on shipping useful, maintainable, deployment-ready projects.
 
 ---
 
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,postgres,html,css,js,react,git,github,postman,linux,idea,vscode" />
+  <img src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,postgres,html,css,js,react,git,github,postman,idea,vscode" />
 </p>
 
 ---
 
 ## Featured Repositories
 
-| Project | Description |
+| Project | What it shows |
 |---|---|
-| [digital-resume](https://github.com/Abhinay-Tiwari01/digital-resume) | Personal digital resume project for presenting profile and experience in a modern format. |
-| [TheVaultOfMemories](https://github.com/Abhinay-Tiwari01/TheVaultOfMemories) | Memory-focused project with an organized structure for storing and managing personal content. |
-| [ServerVault](https://github.com/Abhinay-Tiwari01/ServerVault) | Server-side project centered around secure storage, structure, or backend utility patterns. |
-| [psm-new-exes-portal](https://github.com/Abhinay-Tiwari01/psm-new-exes-portal) | Portal-style application with structured UI and backend integration. |
-| [recipe-finder-react](https://github.com/Abhinay-Tiwari01/recipe-finder-react) | React-based recipe search application focused on frontend interaction. |
-| [LoginPage](https://github.com/Abhinay-Tiwari01/LoginPage) | Authentication/login UI project. |
+| [digital-resume](https://github.com/Abhinay-Tiwari01/digital-resume) | A modern digital resume/profile project. |
+| [TheVaultOfMemories](https://github.com/Abhinay-Tiwari01/TheVaultOfMemories) | A memory-focused app with organized content handling. |
+| [ServerVault](https://github.com/Abhinay-Tiwari01/ServerVault) | Backend/server-side utility or secure storage style project. |
+| [psm-new-exes-portal](https://github.com/Abhinay-Tiwari01/psm-new-exes-portal) | Portal-style application with structured UI/backend integration. |
+| [recipe-finder-react](https://github.com/Abhinay-Tiwari01/recipe-finder-react) | React project for searching and exploring recipes. |
+| [LoginPage](https://github.com/Abhinay-Tiwari01/LoginPage) | Authentication/login UI work. |
 | [SpringBootMVC_CRUD](https://github.com/Abhinay-Tiwari01/SpringBootMVC_CRUD) | Spring Boot MVC CRUD application. |
 | [springboot-crud-auth-app](https://github.com/Abhinay-Tiwari01/springboot-crud-auth-app) | CRUD app with authentication features. |
 
 ---
 
-## Highlights
+## What I Do
 
-- Clean backend design with Spring Boot.
-- Authentication and role-based access patterns.
-- CRUD applications with structured layers.
-- Full-stack integration experience.
-- Focus on practical deployment-ready projects.
+- Build backend applications using Java and Spring Boot.
+- Design secure authentication and authorization flows.
+- Create REST APIs with clean Controller, Service, and Repository architecture.
+- Work with SQL databases, Spring Data JPA, and entity relationships.
+- Develop responsive and modern user interfaces using React.js, HTML5, CSS3, and JavaScript.
+- Integrate React frontends with Spring Boot REST APIs.
+- Manage application state, routing, and reusable components in React.
+- Consume and handle REST APIs using Fetch API or Axios.
+- Design responsive, mobile-friendly layouts with modern CSS techniques.
+- Use Git and GitHub for version control and collaborative development.
+- Test and debug applications using Postman and browser developer tools.
+- Deploy full-stack applications using platforms such as Netlify, Render, and Supabase.
 
 ---
 
@@ -91,7 +96,7 @@ I build practical software with clean architecture, strong validation, and a str
 
 ---
 
-## Contact
+## Connect
 
 <p align="center">
   <a href="https://github.com/Abhinay-Tiwari01">
