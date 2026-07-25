@@ -16,16 +16,11 @@
   <table>
     <tr>
       <td align="center" width="180">
-        <img src="https://avatars.githubusercontent.com/u/193894357?v=4" width="160" height="160" style="border-radius:50%; border:5px solid #2563eb; box-shadow:0 0 28px rgba(37,99,235,0.75);" />
+        <img src="https://avatars.githubusercontent.com/u/193894357?v=4" width="160" height="160" style="border-radius:50%; border:5px solid #2563eb;" />
       </td>
       <td align="left">
-
-### Hi, I'm Abhinay Tiwari
-
-Backend Java Developer focused on **Spring Boot**, **REST APIs**, **security**, and **full-stack development**.
-
-I build practical software with clean architecture, strong validation, and polished user experiences.
-
+        <h3>Hi, I'm Abhinay Tiwari</h3>
+        <p>Backend Java Developer focused on Spring Boot, REST APIs, security, and full-stack development.</p>
       </td>
     </tr>
   </table>
